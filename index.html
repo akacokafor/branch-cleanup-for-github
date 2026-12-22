@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy policy · Branch Cleanup for GitHub</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #ffffff;
+        --fg: #1f2328;
+        --muted: #59636e;
+        --border: #d1d9e0;
+        --link: #0969da;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0d1117;
+          --fg: #e6edf3;
+          --muted: #9198a1;
+          --border: #3d444d;
+          --link: #4493f8;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        line-height: 1.55;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 48px 20px 72px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 32px;
+        line-height: 1.2;
+      }
+      h2 {
+        margin: 32px 0 8px;
+        font-size: 20px;
+      }
+      p, li {
+        color: var(--fg);
+      }
+      .meta {
+        color: var(--muted);
+        margin-top: 0;
+      }
+      a {
+        color: var(--link);
+      }
+      code {
+        font-size: 0.92em;
+      }
+      ul {
+        padding-left: 1.2em;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy policy for Branch Cleanup for GitHub</h1>
+      <p class="meta">Last updated: 22 December 2026</p>
+
+      <p>Branch Cleanup for GitHub is a Chrome extension that helps you select branches on a GitHub repository’s branch list and delete the branches you confirm.</p>
+      <p>This extension is independent. It is not affiliated with, endorsed by, or sponsored by GitHub, Inc.</p>
+
+      <h2>What the extension handles</h2>
+      <p>The extension runs only on GitHub branch list pages:</p>
+      <ul>
+        <li><code>https://github.com/&lt;owner&gt;/&lt;repo&gt;/branches</code></li>
+        <li><code>https://github.com/&lt;owner&gt;/&lt;repo&gt;/branches/yours</code></li>
+        <li><code>https://github.com/&lt;owner&gt;/&lt;repo&gt;/branches/active</code></li>
+        <li><code>https://github.com/&lt;owner&gt;/&lt;repo&gt;/branches/stale</code></li>
+        <li><code>https://github.com/&lt;owner&gt;/&lt;repo&gt;/branches/all</code></li>
+      </ul>
+      <p>On those pages it reads information already shown in your browser, including:</p>
+      <ul>
+        <li>The repository owner and name from the page address</li>
+        <li>Branch names, and whether a branch is the default branch</li>
+        <li>Pull request labels shown next to a branch</li>
+        <li>Your GitHub sign-in state, so it can tell whether delete actions are available</li>
+      </ul>
+      <p>When you ask it to select branches on other pages, it loads those GitHub branch pages in your browser. When you confirm a delete, it asks GitHub to delete the selected branches.</p>
+      <p>The extension uses your existing GitHub browser session. It does not ask for, read, or store a password, personal access token, or cookie value.</p>
+
+      <h2>What stays on your device</h2>
+      <ul>
+        <li>The branches you select are kept in the page while you stay on that repository. They are cleared when you leave the repository or close the page.</li>
+        <li>Your preferred page size, 20, 50, or 100, is saved in the browser’s local storage for github.com.</li>
+      </ul>
+
+      <h2>What the extension does not do</h2>
+      <ul>
+        <li>It does not send branch names, repository names, or account details to the developer.</li>
+        <li>It does not use analytics, advertising, or tracking.</li>
+        <li>It does not sell user data.</li>
+        <li>It does not use the information it reads for advertising, credit decisions, or any purpose other than the branch cleanup you request.</li>
+        <li>It does not run on websites other than GitHub branch list pages.</li>
+      </ul>
+
+      <h2>Sharing</h2>
+      <p>Delete requests and branch-list requests go only to github.com, using your signed-in browser session. GitHub processes those requests under GitHub’s own terms and privacy statement. The developer does not receive a copy of that data.</p>
+
+      <h2>Limited Use</h2>
+      <p>The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements. This extension does not use Google APIs. The same limited-use commitment applies to the GitHub page information it reads: that information is used only to provide the branch cleanup feature described in the Chrome Web Store listing.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about this policy can be sent through the support contact on the Chrome Web Store listing.</p>
+    </main>
+  </body>
+</html>
